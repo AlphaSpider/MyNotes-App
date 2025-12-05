@@ -1,0 +1,70 @@
+# Environment variables
+# Keep your sensitive keys and settings out of version control
+.env
+.env.*
+
+# Python
+## Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+## C extensions
+*.so
+
+## Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+## Virtualenv
+.venv/
+venv/
+ENV/
+
+# Django
+## Database files
+db.sqlite3
+db.sqlite3-journal
+
+## Log files
+*.log
+
+## Static and Media files
+# These are typically generated/collected in production
+staticfiles/
+media/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Test reports
+.coverage
+htmlcov/
